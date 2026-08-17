@@ -1,0 +1,3040 @@
+<!DOCTYPE html>
+<html>
+
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>For Tuba Ji 💗</title>
+
+  <style>
+    /* =====================================================
+   BASIC RESET
+===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+}
+
+body {
+    font-family:
+        "Segoe UI",
+        "Poppins",
+        Arial,
+        sans-serif;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            #ffd9e8,
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at bottom right,
+            #e8d7ff,
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #fff0f6,
+            #f8edff,
+            #ffeef5
+        );
+
+    color: #5b3046;
+
+    overflow-x: hidden;
+}
+
+
+/* =====================================================
+   SCREEN SYSTEM
+===================================================== */
+
+.screen {
+    position: fixed;
+
+    inset: 0;
+
+    width: 100%;
+    height: 100vh;
+
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    opacity: 0;
+    visibility: hidden;
+
+    transform:
+        translateX(70px)
+        scale(.97);
+
+    transition:
+        opacity .6s ease,
+        transform .6s ease,
+        visibility .6s ease;
+
+    overflow-y: auto;
+}
+
+.screen.active {
+
+    opacity: 1;
+
+    visibility: visible;
+
+    transform:
+        translateX(0)
+        scale(1);
+
+    z-index: 5;
+}
+
+
+/* =====================================================
+   CARD
+===================================================== */
+
+.card {
+
+    width: min(92vw, 650px);
+
+    max-height: 92vh;
+
+    overflow-y: auto;
+
+    padding: 35px 30px;
+
+    border-radius: 32px;
+
+    background:
+        rgba(255, 255, 255, .78);
+
+    backdrop-filter:
+        blur(18px);
+
+    -webkit-backdrop-filter:
+        blur(18px);
+
+    border:
+        2px solid
+        rgba(255, 255, 255, .9);
+
+    box-shadow:
+        0 25px 80px
+        rgba(180, 88, 130, .22),
+
+        inset 0 1px 0
+        rgba(255, 255, 255, .9);
+
+    text-align: center;
+
+    position: relative;
+}
+
+
+/* =====================================================
+   HEADINGS
+===================================================== */
+
+h1 {
+
+    color: #d94c7d;
+
+    font-size:
+        clamp(28px, 6vw, 42px);
+
+    margin-bottom: 18px;
+
+    text-shadow:
+        0 3px 12px
+        rgba(217, 76, 125, .15);
+}
+
+h2 {
+
+    color: #713d56;
+
+    font-size:
+        clamp(21px, 4vw, 30px);
+
+    line-height: 1.5;
+
+    margin: 25px 0;
+}
+
+
+/* =====================================================
+   TEXT
+===================================================== */
+
+.cute-text {
+
+    font-size:
+        clamp(15px, 3vw, 18px);
+
+    line-height: 1.8;
+
+    color: #684052;
+
+    margin: 12px 0;
+}
+
+.small-text {
+
+    font-size: 13px;
+
+    color: #9d6b80;
+
+    margin-bottom: 15px;
+}
+
+
+/* =====================================================
+   MUSIC BUTTON
+===================================================== */
+
+.music-btn {
+
+    position: fixed;
+
+    top: 18px;
+    right: 18px;
+
+    z-index: 100;
+
+    border: none;
+
+    padding:
+        11px 17px;
+
+    border-radius: 30px;
+
+    background:
+        rgba(255, 255, 255, .8);
+
+    color: #d84d7c;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 8px 25px
+        rgba(160, 67, 110, .2);
+
+    backdrop-filter: blur(10px);
+
+    transition:
+        .3s ease;
+}
+
+.music-btn:hover {
+
+    transform:
+        scale(1.08);
+
+    background: #fff;
+}
+
+
+/* =====================================================
+   BUTTON
+===================================================== */
+
+.cute-btn {
+
+    border: none;
+
+    cursor: pointer;
+
+    margin-top: 22px;
+
+    padding:
+        14px 28px;
+
+    border-radius: 50px;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff6f9f,
+            #c85bff
+        );
+
+    box-shadow:
+        0 10px 25px
+        rgba(205, 82, 143, .28);
+
+    transition:
+        transform .25s ease,
+        box-shadow .25s ease;
+}
+
+.cute-btn:hover {
+
+    transform:
+        translateY(-4px)
+        scale(1.04);
+
+    box-shadow:
+        0 15px 35px
+        rgba(205, 82, 143, .38);
+}
+
+.cute-btn:active {
+
+    transform:
+        scale(.95);
+}
+
+
+/* =====================================================
+   PASSWORD
+===================================================== */
+
+.password-input {
+
+    width: 100%;
+
+    padding: 15px;
+
+    border-radius: 18px;
+
+    border:
+        2px solid #ffd0df;
+
+    outline: none;
+
+    text-align: center;
+
+    font-size: 20px;
+
+    letter-spacing: 8px;
+
+    color: #bd4d78;
+
+    background:
+        rgba(255, 240, 246, .7);
+}
+
+.password-input:focus {
+
+    border-color: #ff79a7;
+
+    box-shadow:
+        0 0 20px
+        rgba(255, 121, 167, .2);
+}
+
+.error-message {
+
+    color: #e04a67;
+
+    margin-top: 12px;
+
+    min-height: 20px;
+
+    font-weight: 600;
+}
+
+
+/* =====================================================
+   HEARTS
+===================================================== */
+
+.big-heart {
+
+    font-size: 75px;
+
+    animation:
+        heartBeat 1.4s infinite;
+}
+
+.floating-heart {
+
+    font-size: 55px;
+
+    animation:
+        floatHeart 3s infinite ease-in-out;
+}
+
+@keyframes heartBeat {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.18);
+    }
+}
+
+@keyframes floatHeart {
+
+    0%,
+    100% {
+        transform:
+            translateY(0)
+            rotate(-5deg);
+    }
+
+    50% {
+        transform:
+            translateY(-15px)
+            rotate(5deg);
+    }
+}
+
+
+/* =====================================================
+   RULE BOX
+===================================================== */
+
+.rules-box {
+
+    padding: 18px;
+
+    margin: 20px 0;
+
+    border-radius: 24px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255, 225, 238, .8),
+            rgba(238, 220, 255, .8)
+        );
+
+    border:
+        1px solid #ffd4e4;
+
+    line-height: 2;
+
+    text-align: left;
+}
+
+
+/* =====================================================
+   QUESTION
+===================================================== */
+
+.top-info {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 10px;
+
+    font-weight: 700;
+
+    color: #d2517c;
+
+    font-size: 14px;
+}
+
+.question-progress {
+
+    width: 100%;
+
+    height: 9px;
+
+    background: #ffe1eb;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    margin-top: 15px;
+}
+
+#progressBar {
+
+    width: 20%;
+
+    height: 100%;
+
+    background:
+        linear-gradient(
+            90deg,
+            #ff6f9f,
+            #b96aff
+        );
+
+    border-radius: inherit;
+
+    transition: width .5s ease;
+}
+
+
+/* =====================================================
+   OPTIONS
+===================================================== */
+
+.options-container {
+
+    display: grid;
+
+    gap: 13px;
+
+    margin-top: 20px;
+}
+
+.option {
+
+    width: 100%;
+
+    padding:
+        15px 18px;
+
+    border-radius: 20px;
+
+    border:
+        2px solid #ffd7e5;
+
+    background:
+        rgba(255, 250, 253, .85);
+
+    color: #693e52;
+
+    text-align: left;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    transition:
+        .3s ease;
+
+    position: relative;
+}
+
+.option:hover {
+
+    transform:
+        translateX(5px);
+
+    border-color:
+        #ff8fb2;
+
+    background:
+        #fff2f7;
+}
+
+.option.correct {
+
+    background:
+        linear-gradient(
+            135deg,
+            #baffcf,
+            #7df3aa
+        );
+
+    border-color:
+        #36c66b;
+
+    color: #145f31;
+
+    animation:
+        correctPop .5s ease;
+}
+
+.option.wrong {
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffc5cc,
+            #ff8997
+        );
+
+    border-color:
+        #e94f63;
+
+    color: #791d2a;
+
+    animation:
+        wrongShake .45s ease;
+}
+
+.option.disabled {
+
+    cursor:
+        not-allowed;
+}
+
+@keyframes correctPop {
+
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.04);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes wrongShake {
+
+    0%,
+    100% {
+        transform: translateX(0);
+    }
+
+    25% {
+        transform: translateX(-8px);
+    }
+
+    75% {
+        transform: translateX(8px);
+    }
+}
+
+
+/* =====================================================
+   NOTIFICATIONS
+===================================================== */
+
+.answer-notification {
+
+    min-height: 42px;
+
+    margin-top: 18px;
+
+    font-size: 19px;
+
+    font-weight: 800;
+
+    color: #d24c7a;
+
+    animation:
+        popNotification .5s ease;
+}
+
+@keyframes popNotification {
+
+    from {
+        opacity: 0;
+        transform: scale(.7);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.question-note {
+
+    margin-top: 10px;
+
+    font-size: 14px;
+
+    color: #a06279;
+
+    font-style: italic;
+}
+
+
+/* =====================================================
+   SCORE
+===================================================== */
+
+.score-box {
+
+    margin: 20px auto;
+
+    padding: 15px;
+
+    border-radius: 22px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #fff0f7,
+            #f2eaff
+        );
+
+    border:
+        2px solid #ffd8e8;
+
+    color: #b04b76;
+
+    max-width: 300px;
+}
+
+.score-box strong {
+
+    display: block;
+
+    font-size: 32px;
+
+    color: #df4f83;
+
+    margin-top: 5px;
+}
+
+
+/* =====================================================
+   CHEER
+===================================================== */
+
+.cheer-emoji {
+
+    font-size: 70px;
+
+    animation:
+        bounceCheer 1s infinite;
+}
+
+@keyframes bounceCheer {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+
+/* =====================================================
+   SPECIAL FINAL PRE SCREEN
+===================================================== */
+
+.special-card {
+
+    background:
+        linear-gradient(
+            145deg,
+            rgba(255, 246, 250, .9),
+            rgba(246, 239, 255, .9)
+        );
+}
+
+.special-hearts {
+
+    font-size: 35px;
+
+    margin-bottom: 15px;
+
+    letter-spacing: 8px;
+
+    animation:
+        floatingFlowers 2s infinite;
+}
+
+@keyframes floatingFlowers {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+.special-message {
+
+    font-size: 18px;
+
+    line-height: 2;
+
+    color: #71435a;
+
+    padding: 20px;
+}
+
+
+/* =====================================================
+   FINAL QUESTION
+===================================================== */
+
+.final-question-card {
+
+    border:
+        3px solid
+        rgba(255, 171, 199, .7);
+
+    box-shadow:
+        0 0 60px
+        rgba(255, 105, 157, .25);
+}
+
+.final-crown {
+
+    font-size: 55px;
+
+    animation:
+        heartBeat 1.3s infinite;
+}
+
+.final-label {
+
+    color: #df4f83;
+
+    font-weight: 800;
+
+    letter-spacing: 2px;
+}
+
+
+/* =====================================================
+   RAIN
+===================================================== */
+
+#rainContainer {
+
+    position: fixed;
+
+    inset: 0;
+
+    pointer-events: none;
+
+    z-index: 999;
+
+    overflow: hidden;
+}
+
+.rain-item {
+
+    position: absolute;
+
+    top: -80px;
+
+    animation:
+        fallRain linear forwards;
+
+    user-select: none;
+}
+
+@keyframes fallRain {
+
+    0% {
+        transform:
+            translateY(-80px)
+            rotate(0deg);
+        opacity: 1;
+    }
+
+    100% {
+        transform:
+            translateY(110vh)
+            rotate(360deg);
+        opacity: .2;
+    }
+}
+
+
+/* =====================================================
+   GIFT
+===================================================== */
+
+.gift-box {
+
+    width: 180px;
+
+    height: 180px;
+
+    margin: 35px auto;
+
+    position: relative;
+
+    cursor: pointer;
+
+    transition:
+        transform .4s ease;
+}
+
+.gift-box:hover {
+
+    transform:
+        scale(1.08)
+        rotate(-2deg);
+}
+
+.gift-body {
+
+    width: 150px;
+
+    height: 120px;
+
+    position: absolute;
+
+    bottom: 0;
+
+    left: 15px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius:
+        10px 10px 25px 25px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff6597,
+            #e23c76
+        );
+
+    box-shadow:
+        0 15px 30px
+        rgba(218, 60, 112, .3);
+
+    font-size: 60px;
+}
+
+.gift-lid {
+
+    position: absolute;
+
+    top: 20px;
+
+    left: 5px;
+
+    width: 170px;
+
+    height: 45px;
+
+    border-radius: 12px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff8ab1,
+            #ef4d85
+        );
+
+    z-index: 2;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 30px;
+
+    transition:
+        transform .8s ease;
+}
+
+.gift-box.open .gift-lid {
+
+    transform:
+        translateY(-100px)
+        rotate(-15deg);
+}
+
+#giftResult {
+
+    font-size: 20px;
+
+    font-weight: 700;
+
+    color: #d94d7d;
+
+    min-height: 30px;
+}
+
+
+/* =====================================================
+   TWO PHOTO FRAME
+===================================================== */
+
+.two-photo-frame {
+
+    display: flex;
+
+    gap: 15px;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    margin: 25px 0;
+}
+
+.photo-frame {
+
+    width:
+        min(42%, 220px);
+
+    padding: 9px;
+
+    background: #fff;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 10px 25px
+        rgba(150, 71, 110, .2);
+
+    border:
+        5px solid #ffd0e1;
+
+    transform:
+        rotate(-2deg);
+
+    animation:
+        photoFloat 3s infinite ease-in-out;
+}
+
+.photo-frame:nth-child(2) {
+
+    transform:
+        rotate(2deg);
+
+    animation-delay:
+        .5s;
+}
+
+.photo-frame img {
+
+    display: block;
+
+    width: 100%;
+
+    height: 240px;
+
+    object-fit: cover;
+
+    border-radius: 12px;
+}
+
+@keyframes photoFloat {
+
+    0%,
+    100% {
+        transform:
+            translateY(0)
+            rotate(-2deg);
+    }
+
+    50% {
+        transform:
+            translateY(-8px)
+            rotate(1deg);
+    }
+}
+
+
+/* =====================================================
+   LETTER
+===================================================== */
+
+.letter-frame {
+
+    padding: 25px;
+
+    margin-top: 20px;
+
+    border-radius: 25px;
+
+    background:
+        rgba(255, 244, 249, .8);
+
+    border:
+        2px solid #ffd4e3;
+
+    box-shadow:
+        inset 0 0 25px
+        rgba(255, 160, 193, .08);
+}
+
+.letter-frame h2 {
+
+    font-size: 22px;
+
+    margin: 10px 0 20px;
+}
+
+.flower {
+
+    font-size: 35px;
+}
+
+.typing-text {
+
+    text-align: left;
+
+    line-height: 2;
+
+    font-size: 16px;
+
+    color: #664052;
+
+    white-space: normal;
+}
+
+.typing-word {
+
+    opacity: 0;
+
+    display: inline;
+
+    animation:
+        wordAppear .25s forwards;
+}
+
+@keyframes wordAppear {
+
+    from {
+        opacity: 0;
+        transform: translateX(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+
+/* =====================================================
+   TRAIN
+===================================================== */
+
+.train-window {
+
+    width: 100%;
+
+    height: 300px;
+
+    overflow: hidden;
+
+    position: relative;
+
+    border-radius: 25px;
+
+    background:
+        linear-gradient(
+            180deg,
+            #e7d9ff,
+            #fff1f7
+        );
+
+    border:
+        5px solid #ffd1e2;
+
+    box-shadow:
+        inset 0 0 35px
+        rgba(170, 100, 150, .15);
+
+    margin:
+        25px 0;
+}
+
+.photo-train {
+
+    position: absolute;
+
+    top: 25px;
+
+    left: 0;
+
+    display: flex;
+
+    gap: 15px;
+
+    width: max-content;
+
+    animation:
+        trainMove 55s linear infinite;
+}
+
+.train-photo {
+
+    width: 190px;
+
+    height: 250px;
+
+    padding: 7px;
+
+    background: white;
+
+    border-radius: 18px;
+
+    border:
+        4px solid #ffb9d2;
+
+    box-shadow:
+        0 8px 25px
+        rgba(130, 66, 100, .25);
+
+    flex-shrink: 0;
+
+    position: relative;
+}
+
+.train-photo::after {
+
+    content: "💗";
+
+    position: absolute;
+
+    bottom: -12px;
+
+    left: 50%;
+
+    transform:
+        translateX(-50%);
+
+    background: white;
+
+    width: 30px;
+
+    height: 30px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+}
+
+.train-photo img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    border-radius: 12px;
+}
+
+@keyframes trainMove {
+
+    from {
+        transform:
+            translateX(-2050px);
+    }
+
+    to {
+        transform:
+            translateX(100%);
+    }
+}
+
+
+/* =====================================================
+   TRAIN NOTE
+===================================================== */
+
+.train-note-frame {
+
+    padding: 22px;
+
+    border-radius: 25px;
+
+    background:
+        rgba(255, 245, 250, .9);
+
+    border:
+        2px solid #ffd3e3;
+
+    margin-top: 15px;
+}
+
+
+/* =====================================================
+   ENDING
+===================================================== */
+
+.ending-hearts {
+
+    font-size: 38px;
+
+    letter-spacing: 4px;
+
+    animation:
+        heartBeat 1.5s infinite;
+}
+
+.final-thanks {
+
+    font-size: 22px;
+
+    line-height: 2;
+
+    color: #d44e7d;
+
+    font-weight: 700;
+
+    margin:
+        25px 0;
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media (max-width: 600px) {
+
+    .screen {
+        padding: 12px;
+    }
+
+    .card {
+        padding:
+            25px 17px;
+
+        border-radius: 25px;
+
+        max-height: 94vh;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    .cute-text {
+        font-size: 15px;
+    }
+
+    .photo-frame {
+        width: 45%;
+    }
+
+    .photo-frame img {
+        height: 190px;
+    }
+
+    .train-window {
+        height: 260px;
+    }
+
+    .train-photo {
+        width: 165px;
+        height: 220px;
+    }
+
+    .music-btn {
+        top: 10px;
+        right: 10px;
+        font-size: 12px;
+        padding: 9px 12px;
+    }
+}
+  </style>
+
+  
+</head>
+<body>
+  <link rel="stylesheet" href="style.css">
+
+    <!-- Background Effects -->
+    <div class="bg-hearts"></div>
+
+    <!-- Music -->
+    
+
+    <!-- Music Button -->
+    <button id="musicBtn" class="music-btn" onclick="toggleMusic()">
+        🎵 OFF
+    </button><audio id="bgMusic" src="https://mp3tourl.com/audio/1786983457207-9b0323b8-d062-49db-9866-c92c0a0b46e8.mp3" loop></audio>
+    <!-- ================= PASSWORD SCREEN ================= -->
+
+    <section id="passwordScreen" class="screen active">
+
+        <div class="card password-card">
+
+            <div class="floating-heart">💗</div>
+
+            <h1>🔐 A Little Secret</h1>
+
+            <p class="cute-text">
+                Princess Tuba ke liye ek chhota sa secret game hai... 🌸
+            </p>
+
+            <p class="small-text">
+                Pehle secret password enter kijiye ma'am 👀💞
+            </p>
+
+            <input
+                type="password"
+                id="passwordInput"
+                class="password-input"
+                placeholder="Enter password..."
+                maxlength="4"
+            >
+
+            <button class="cute-btn" onclick="checkPassword()">
+                Unlock My Little World 💖
+            </button>
+
+            <p id="passwordError" class="error-message"></p>
+
+        </div>
+
+    </section>
+
+    <!-- ================= WELCOME SCREEN ================= -->
+
+    <section id="welcomeScreen" class="screen">
+
+        <div class="card">
+
+            <div class="big-heart">💗</div>
+
+            <h1>Welcome, Princess Tuba 🌸</h1>
+
+            <p class="cute-text">
+                Aapke liye ek chhota sa game hai...
+                lekin iske andar thodi si feelings bhi hidden hain. 🥹❤️
+            </p>
+
+            <p class="cute-text">
+                Bas thoda sa patience aur ek cute si smile chahiye. 💞
+            </p>
+
+            <button class="cute-btn" onclick="startGame()">
+                Start Game 💖
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= GAME INTRO ================= -->
+
+    <section id="introScreen" class="screen">
+
+        <div class="card">
+
+            <div class="emoji-title">🎮💗</div>
+
+            <h1>Welcome to the Little Challenge</h1>
+
+            <p>
+                Tuba Ji, game me total <b>5 questions</b> hain. 🌸
+            </p>
+
+            <div class="rules-box">
+
+                <p>💯 Correct answer = <b>+100 points</b></p>
+
+                <p>🥲 Wrong answer = <b>-25 points</b></p>
+
+                <p>♾️ Lives = <b>Unlimited</b></p>
+
+                <p>🔓 Final gift unlock = <b>350+ points</b></p>
+
+                <p>
+                    👀 Isliye thoda sambhal kar answer dijiye,
+                    Princess.
+                </p>
+
+            </div>
+
+            <p class="cute-text">
+                Aur haan... cheat karne ki koshish hui toh
+                game ko sab pata chal jayega. 👀😂
+            </p>
+
+            <button class="cute-btn" onclick="showQuestion(0)">
+                Let's Go 💕
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= QUESTION SCREEN ================= -->
+
+    <section id="questionScreen" class="screen">
+
+        <div class="card question-card">
+
+            <div class="top-info">
+
+                <span id="questionNumber">
+                    Question 1/5
+                </span>
+
+                <span id="scoreDisplay">
+                    💗 0 Points
+                </span>
+
+            </div>
+
+            <div class="question-progress">
+                <div id="progressBar"></div>
+            </div>
+
+            <h2 id="questionText">
+                Question
+            </h2>
+
+            <div id="optionsContainer" class="options-container"></div>
+
+            <div id="answerNotification" class="answer-notification"></div>
+
+            <p id="questionNote" class="question-note"></p>
+
+        </div>
+
+    </section>
+
+    <!-- ================= CHEER SCREEN ================= -->
+
+    <section id="cheerScreen" class="screen">
+
+        <div class="card cheer-card">
+
+            <div id="cheerEmoji" class="cheer-emoji">
+                🎉💗
+            </div>
+
+            <h1 id="cheerTitle">
+                Yayyy! 🥳
+            </h1>
+
+            <p id="cheerMessage" class="cute-text">
+                Tuba Ji ne kamaal kar diya! 💕
+            </p>
+
+            <div class="score-box">
+                💗 Your Score
+                <strong id="cheerScore">0</strong>
+            </div>
+
+            <button class="cute-btn" onclick="continueAfterCheer()">
+                Next 💞
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= PRE FINAL QUESTION SCREEN ================= -->
+
+    <section id="preFinalScreen" class="screen">
+
+        <div class="card special-card">
+
+            <div class="special-hearts">
+                🌸💗🌸
+            </div>
+
+            <h1>One Last Question... 👀</h1>
+
+            <p class="special-message">
+
+                Tuba Ma'am... 🥹❤️
+
+                <br><br>
+
+                Mujhe is question ka answer pta hai
+                lekin ek or baar ki ummid 🥲
+
+                <br><br>
+
+                Shayad iss baar kuch unexpected ho...
+                ya shayad nahi. 👀💗
+
+            </p>
+
+            <div class="score-box">
+                Current Score:
+                <strong id="preFinalScore">0</strong>
+            </div>
+
+            <button class="cute-btn" onclick="showQuestion(4)">
+                Let's see... 👀💞
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FINAL QUESTION ================= -->
+
+    <section id="finalQuestionScreen" class="screen">
+
+        <div class="card final-question-card">
+
+            <div class="final-crown">👑</div>
+
+            <p class="final-label">
+                THE FINAL QUESTION 😗
+            </p>
+
+            <h1>
+                Do you love me? 👀❤️
+            </h1>
+
+            <p class="cute-text">
+                Princess Tuba... answer carefully. 🥹
+            </p>
+
+            <div id="finalOptions" class="options-container"></div>
+
+            <div id="finalNotification" class="answer-notification"></div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= AFTER FINAL ================= -->
+
+    <section id="afterFinalScreen" class="screen">
+
+        <div class="card">
+
+            <div class="crying-big">
+                😭😭😭
+            </div>
+
+            <h1>
+                Aap jeet to gaye 🥳
+            </h1>
+
+            <p class="cute-text">
+                Lekin kya mai itna bura? 🥲
+            </p>
+
+            <p class="cute-text">
+                Khair... answer toh mil gaya ma'am. 😭💗
+            </p>
+
+            <button class="cute-btn" onclick="showGift()">
+                Next... 🎁
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= GIFT SCREEN ================= -->
+
+    <section id="giftScreen" class="screen">
+
+        <div class="card gift-card">
+
+            <h1>There is something for you... 🎁</h1>
+
+            <p class="cute-text">
+                Princess Tuba, ek baar is gift ko open kijiye. 💗
+            </p>
+
+            <div id="giftBox" class="gift-box" onclick="openGift()">
+
+                <div class="gift-lid">
+                    🎀
+                </div>
+
+                <div class="gift-body">
+                    🎁
+                </div>
+
+            </div>
+
+            <p id="giftHint">
+                Tap the gift 🎁
+            </p>
+
+            <div id="giftResult"></div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= TWO PHOTO PROPOSAL ================= -->
+
+    <section id="proposalScreen" class="screen">
+
+        <div class="card proposal-card">
+
+            <h1>
+                For Tuba Ji 🌸
+            </h1>
+
+            <div class="two-photo-frame">
+
+                <div class="photo-frame">
+                    <img
+                        src="https://i.ibb.co/kgJ3kRVz/file-0000000031887207ac52a097503b9165.jpg"
+                        alt="My Photo"
+                    >
+                </div>
+
+                <div class="photo-frame">
+                    <img
+                        src="https://i.ibb.co/nNQS9Fkw/IMG-20260817-125802.jpg"
+                        alt="My Photo"
+                    >
+                </div>
+
+            </div>
+
+            <div class="letter-frame">
+
+                <div class="flower">🌸</div>
+
+                <h2>Hey… my favourite person 💗🌸</h2>
+
+                <div
+                    id="proposalText"
+                    class="typing-text"
+                ></div>
+
+            </div>
+
+            <button class="cute-btn" onclick="showTrainScreen()">
+                One more thing.... 👀💗
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= TRAIN PHOTO SCREEN ================= -->
+
+    <section id="trainScreen" class="screen">
+
+        <div class="card train-card">
+
+            <h1>
+                One More Little Thing... 🌷
+            </h1>
+
+            <p class="cute-text">
+                Tuba Ma'am, bas kuch memories aapke saamne se guzarna chahti hain. 💗
+            </p>
+
+            <div class="train-window">
+
+                <div id="photoTrain" class="photo-train">
+
+                    <!-- 1 -->
+                    <div class="train-photo">
+                        <img src="https://i.ibb.co/wjywbtm/Snapchat-114563564.jpg">
+                    </div>
+
+                    <!-- 2 -->
+                    <div class="train-photo">
+                        <img src="https://i.ibb.co/WWLG7ZJD/IMG-20260817-125728.jpg">
+                    </div>
+
+                    <!-- 3 -->
+                    <div class="train-photo">
+                        <img src="https://i.ibb.co/0VYYSrWT/IMG-20260817-125912.jpg">
+                    </div>
+
+                    <!-- 4 -->
+                    <div class="train-photo">
+                        <img src="https://i.ibb.co/LXR4gJMb/IMG-20260817-125948.jpg">
+                    </div>
+
+                    <!-- 5 -->
+                    <div class="train-photo">
+                        <img src="https://i.ibb.co/QjnWzJ7B/IMG-20260603-183610.jpg">
+                    </div>
+
+                    <!-- 6 -->
+                    <div class="train-photo">
+                        <img src="https://i.ibb.co/tP4Bn6sr/IMG-20260817-212133.png">
+                    </div>
+
+                    <!-- 7 -->
+                    <div class="train-photo">
+                        <img src="https://i.ibb.co/yc2HHSFY/IMG-20260817-125902.jpg">
+                    </div>
+
+                    <!-- 8 -->
+                    <div class="train-photo">
+                        <img src="https://i.ibb.co/4nK3ZjqK/IMG-20260817-130020.jpg">
+                    </div>
+
+                    <!-- 9 -->
+                    <div class="train-photo">
+                        <img src="https://i.ibb.co/xSM6GnCv/IMG-20260817-125844.jpg">
+                    </div>
+
+                    <!-- 10 -->
+                    <div class="train-photo">
+                        <img src="https://i.ibb.co/Xf1S5F88/IMG-20260817-125634.jpg">
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="train-note-frame">
+
+                <div id="trainNote" class="typing-text"></div>
+
+            </div>
+
+            <button class="cute-btn" onclick="showThankYou()">
+                End of the Journey 💗
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= THANK YOU ================= -->
+
+    <section id="thankYouScreen" class="screen">
+
+        <div class="card ending-card">
+
+            <div class="ending-hearts">
+                💗💞💖💝🩷❤️
+            </div>
+
+            <h1>
+                Thank You, Tuba Ji 🌸
+            </h1>
+
+            <p class="final-thanks">
+                Thankyou... your ab aap jo bhi mujhe mante ho ☺️
+            </p>
+
+            <p class="cute-text">
+                Bas itna hi kehna tha...
+                aur jo dil me tha, woh keh diya. ❤️
+            </p>
+
+            <p class="cute-text">
+                Aap hamesha khush rahiye, Princess Tuba. 🌷✨
+            </p>
+
+            <button class="cute-btn" onclick="finishGame()">
+                Over 💗
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= GAME OVER ================= -->
+
+    <section id="gameOverScreen" class="screen">
+
+        <div class="card">
+
+            <div class="big-heart">
+                💗
+            </div>
+
+            <h1>
+                Thank You For Playing 🌸
+            </h1>
+
+            <p class="cute-text">
+                Tuba Ji, game khatam hua...
+                lekin ye little memory yahin rahegi. ❤️
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Falling Hearts Container -->
+    <div id="rainContainer"></div>
+
+    <script src="script.js"></script>
+
+  <script>
+    /* =====================================================
+   GAME DATA
+===================================================== */
+
+const questions = [
+
+    {
+        question:
+            "Who is the prettiest girl in the universe 👀?",
+
+        options: [
+            "A) Cindrella 🙂",
+            "B) It's me 💕",
+            "C) Ema Watson 🙃",
+            "D) Ashwarya 😒"
+        ],
+
+        correct: 1,
+
+        correctNote:
+            "Cheating nahi hui... bas answer bahut obvious tha. 👀💕",
+
+        wrongNote:
+            "Princess Tuba ko thoda aur sochna chahiye tha. 👀🥲"
+    },
+
+    {
+        question:
+            "What do I probably notice first in you?",
+
+        options: [
+            "A) Your smile ☺️",
+            "B) Your eyes 👀",
+            "C) Your hair 😌",
+            "D) Everything about you 💕"
+        ],
+
+        correct: 3,
+
+        correctNote:
+            "Aapki ek cheez choose karna hi mushkil hai, Tuba Ji. 💗",
+
+        wrongNote:
+            "Ma'am... sirf ek cheez? 👀💕"
+    },
+
+    {
+        question:
+            "What kind of conversations do you enjoy most? 😂",
+
+        options: [
+            "A) Random & funny 😂",
+            "B) Flirty talks 👀",
+            "C) kyu batau 💕",
+            "D) Nothing 😒"
+        ],
+
+        correct: 2,
+
+        correctNote:
+            "Hmmm... ye answer expected tha. 😂💗",
+
+        wrongNote:
+            "Tuba Ma'am kuch toh secret hai. 👀😂"
+    },
+
+    {
+        question:
+            "If you liked someone, how would you want him to figure it out? 👀",
+
+        options: [
+            "A) Through my actions 🙂",
+            "B) Through my texts 😗",
+            "C) I’d tell him directly 🙃",
+            "D) Even if I like it, I will not accept it. 😒"
+        ],
+
+        correct: 3,
+
+        correctNote:
+            "Ahaaa... answer samajh aa gaya. 👀😂💗",
+
+        wrongNote:
+            "Princess Tuba... ye answer thoda suspicious tha. 😂"
+    },
+
+    {
+        question:
+            "THE FINAL QUESTION 😗 — Do you love me? 👀❤️",
+
+        options: [
+            "A) Yes ❤️",
+            "B) Maybe 👀",
+            "C) Probably yes 😗",
+            "D) Bilkul nahi 😭"
+        ],
+
+        correct: 3,
+
+        correctNote:
+            "Aapne final answer bhi de diya... 🥲❤️"
+    }
+
+];
+
+
+/* =====================================================
+   VARIABLES
+===================================================== */
+
+let currentQuestion = 0;
+
+let score = 0;
+
+let answeredCorrectly = false;
+
+let musicPlaying = false;
+
+let typingTimer = null;
+
+
+/* =====================================================
+   SCREEN HELPER
+===================================================== */
+
+function showScreen(id) {
+
+    document
+        .querySelectorAll(".screen")
+        .forEach(screen => {
+
+            screen.classList.remove("active");
+
+        });
+
+    const target =
+        document.getElementById(id);
+
+    if (!target) return;
+
+    setTimeout(() => {
+
+        target.classList.add("active");
+
+    }, 80);
+}
+
+
+/* =====================================================
+   PASSWORD
+===================================================== */
+
+function checkPassword() {
+
+    const input =
+        document.getElementById("passwordInput");
+
+    const error =
+        document.getElementById("passwordError");
+
+    if (input.value === "1211") {
+
+        error.textContent = "";
+
+        heartRain(
+            [
+                "💖",
+                "💝",
+                "💞",
+                "🩷",
+                "❤️",
+                "💘"
+            ],
+            45,
+            2300
+        );
+
+        setTimeout(() => {
+
+            showScreen("welcomeScreen");
+
+        }, 900);
+
+    } else {
+
+        error.textContent =
+            "Oops ma'am... password thoda secret hai. 🥺💗";
+
+        input.value = "";
+
+        input.animate(
+            [
+                { transform: "translateX(0)" },
+                { transform: "translateX(-8px)" },
+                { transform: "translateX(8px)" },
+                { transform: "translateX(0)" }
+            ],
+            {
+                duration: 350
+            }
+        );
+    }
+}
+
+
+/* =====================================================
+   MUSIC
+===================================================== */
+
+function toggleMusic() {
+
+    const music =
+        document.getElementById("bgMusic");
+
+    const button =
+        document.getElementById("musicBtn");
+
+    if (!music.src ||
+        music.src.includes("YOUR_SONG_URL_HERE")) {
+
+        button.textContent =
+            "🎵 ADD SONG URL";
+
+        return;
+    }
+
+    if (musicPlaying) {
+
+        music.pause();
+
+        musicPlaying = false;
+
+        button.textContent =
+            "🎵 OFF";
+
+    } else {
+
+        music.play()
+            .then(() => {
+
+                musicPlaying = true;
+
+                button.textContent =
+                    "🎵 ON";
+
+            })
+            .catch(() => {
+
+                button.textContent =
+                    "🎵 TAP AGAIN";
+
+            });
+    }
+}
+
+
+/* =====================================================
+   START GAME
+===================================================== */
+
+function startGame() {
+
+    heartRain(
+        [
+            "💖",
+            "💝",
+            "💞",
+            "🩷",
+            "❤️",
+            "💘"
+        ],
+        100,
+        3000
+    );
+
+    setTimeout(() => {
+
+        showScreen("introScreen");
+
+    }, 1300);
+}
+
+
+/* =====================================================
+   SHOW QUESTION
+===================================================== */
+
+function showQuestion(index) {
+
+    currentQuestion = index;
+
+    answeredCorrectly = false;
+
+    if (index === 4) {
+
+        showFinalQuestion();
+
+        return;
+    }
+
+    const q =
+        questions[index];
+
+    document.getElementById(
+        "questionNumber"
+    ).textContent =
+        `Question ${index + 1}/5`;
+
+    document.getElementById(
+        "scoreDisplay"
+    ).textContent =
+        `💗 ${score} Points`;
+
+    document.getElementById(
+        "progressBar"
+    ).style.width =
+        `${((index + 1) / 5) * 100}%`;
+
+    document.getElementById(
+        "questionText"
+    ).textContent =
+        q.question;
+
+    document.getElementById(
+        "answerNotification"
+    ).textContent = "";
+
+    document.getElementById(
+        "questionNote"
+    ).textContent = "";
+
+    const container =
+        document.getElementById(
+            "optionsContainer"
+        );
+
+    container.innerHTML = "";
+
+    q.options.forEach(
+        (optionText, optionIndex) => {
+
+            const button =
+                document.createElement("button");
+
+            button.className =
+                "option";
+
+            button.innerHTML =
+                optionText;
+
+            button.onclick = () => {
+
+                selectAnswer(
+                    optionIndex,
+                    button
+                );
+
+            };
+
+            container.appendChild(button);
+        }
+    );
+
+    showScreen("questionScreen");
+}
+
+
+/* =====================================================
+   ANSWER
+===================================================== */
+
+function selectAnswer(
+    selectedIndex,
+    clickedButton
+) {
+
+    if (answeredCorrectly) return;
+
+    const q =
+        questions[currentQuestion];
+
+    const allOptions =
+        document.querySelectorAll(
+            "#optionsContainer .option"
+        );
+
+    /* CORRECT */
+
+    if (selectedIndex === q.correct) {
+
+        answeredCorrectly = true;
+
+        clickedButton.classList.add(
+            "correct"
+        );
+
+        allOptions.forEach(
+            option => {
+
+                option.classList.add(
+                    "disabled"
+                );
+
+            }
+        );
+
+        score += 100;
+
+        document.getElementById(
+            "scoreDisplay"
+        ).textContent =
+            `💗 ${score} Points`;
+
+        document.getElementById(
+            "answerNotification"
+        ).innerHTML =
+            "🎉 +100 Points! 💖";
+
+        document.getElementById(
+            "questionNote"
+        ).textContent =
+            q.correctNote;
+
+        heartRain(
+            [
+                "💖",
+                "💕",
+                "💗",
+                "✨"
+            ],
+            18,
+            1100
+        );
+
+        setTimeout(() => {
+
+            showCheer();
+
+        }, 1000);
+
+    }
+
+    /* WRONG */
+
+    else {
+
+        clickedButton.classList.add(
+            "wrong"
+        );
+
+        score -= 25;
+
+        document.getElementById(
+            "scoreDisplay"
+        ).textContent =
+            `💗 ${score} Points`;
+
+        document.getElementById(
+            "answerNotification"
+        ).innerHTML =
+            "🥲 -25 Points";
+
+        document.getElementById(
+            "questionNote"
+        ).textContent =
+            q.wrongNote ||
+            "Areee Princess... thoda aur sochiye. 🥲💗";
+
+        setTimeout(() => {
+
+            clickedButton.classList.remove(
+                "wrong"
+            );
+
+        }, 700);
+
+    }
+}
+
+
+/* =====================================================
+   CHEER SCREEN
+===================================================== */
+
+function showCheer() {
+
+    const title =
+        document.getElementById(
+            "cheerTitle"
+        );
+
+    const message =
+        document.getElementById(
+            "cheerMessage"
+        );
+
+    const emoji =
+        document.getElementById(
+            "cheerEmoji"
+        );
+
+    document.getElementById(
+        "cheerScore"
+    ).textContent =
+        score;
+
+    if (currentQuestion === 0) {
+
+        title.textContent =
+            "Yayyy! 🥳";
+
+        message.textContent =
+            "Princess Tuba ne pehla question crack kar diya! 💕";
+
+        emoji.textContent =
+            "🎉💗";
+
+    } else if (currentQuestion === 1) {
+
+        title.textContent =
+            "Beautiful! 🌸";
+
+        message.textContent =
+            "Tuba Ji ka score aur beautiful ho gaya. 💯💗";
+
+        emoji.textContent =
+            "🌸💖";
+
+    } else if (currentQuestion === 2) {
+
+        title.textContent =
+            "Ahaaa! 😂";
+
+        message.textContent =
+            "Ma'am, answer bilkul expected tha. 👀💗";
+
+        emoji.textContent =
+            "😂💕";
+
+    } else if (currentQuestion === 3) {
+
+        title.textContent =
+            "Almost There! 🥹";
+
+        message.textContent =
+            "Princess Tuba final question ke bahut kareeb hain. 💗";
+
+        emoji.textContent =
+            "🥹🌷";
+    }
+
+    showScreen("cheerScreen");
+}
+
+
+/* =====================================================
+   AFTER CHEER
+===================================================== */
+
+function continueAfterCheer() {
+
+    if (currentQuestion === 3) {
+
+        document.getElementById(
+            "preFinalScore"
+        ).textContent =
+            score;
+
+        showScreen(
+            "preFinalScreen"
+        );
+
+        return;
+    }
+
+    showQuestion(
+        currentQuestion + 1
+    );
+}
+
+
+/* =====================================================
+   FINAL QUESTION
+===================================================== */
+
+function showFinalQuestion() {
+
+    const container =
+        document.getElementById(
+            "finalOptions"
+        );
+
+    const notification =
+        document.getElementById(
+            "finalNotification"
+        );
+
+    container.innerHTML = "";
+
+    notification.textContent = "";
+
+    questions[4].options.forEach(
+        (optionText, index) => {
+
+            const button =
+                document.createElement("button");
+
+            button.className =
+                "option";
+
+            button.innerHTML =
+                optionText;
+
+            button.onclick = () => {
+
+                finalAnswer(
+                    index,
+                    button
+                );
+
+            };
+
+            container.appendChild(
+                button
+            );
+        }
+    );
+
+    showScreen(
+        "finalQuestionScreen"
+    );
+}
+
+
+/* =====================================================
+   FINAL ANSWER
+===================================================== */
+
+function finalAnswer(
+    selectedIndex,
+    button
+) {
+
+    const allOptions =
+        document.querySelectorAll(
+            "#finalOptions .option"
+        );
+
+    if (selectedIndex === 3) {
+
+        button.classList.add(
+            "correct"
+        );
+
+        allOptions.forEach(
+            option => {
+
+                option.classList.add(
+                    "disabled"
+                );
+
+            }
+        );
+
+        /* Final answer gets +100 */
+
+        score += 100;
+
+        document.getElementById(
+            "finalNotification"
+        ).innerHTML =
+            "😭 +100 Points... lekin ye answer dard de gaya. 🥲";
+
+        /* Massive crying rain */
+
+        heartRain(
+            [
+                "😭",
+                "😭",
+                "🥲",
+                "💔",
+                "😭",
+                "🥺"
+            ],
+            150,
+            4200
+        );
+
+        setTimeout(() => {
+
+            showScreen(
+                "afterFinalScreen"
+            );
+
+        }, 3000);
+
+    } else {
+
+        button.classList.add(
+            "wrong"
+        );
+
+        score -= 25;
+
+        document.getElementById(
+            "finalNotification"
+        ).innerHTML =
+            "🥲 -25 Points... Princess ne twist kar diya! 👀";
+
+        setTimeout(() => {
+
+            button.classList.remove(
+                "wrong"
+            );
+
+        }, 800);
+    }
+}
+
+
+/* =====================================================
+   GIFT
+===================================================== */
+
+function showGift() {
+
+    document.getElementById(
+        "giftResult"
+    ).innerHTML = "";
+
+    document.getElementById(
+        "giftHint"
+    ).textContent =
+        `Current Score: ${score} 💗`;
+
+    showScreen(
+        "giftScreen"
+    );
+}
+
+
+/* =====================================================
+   OPEN GIFT
+===================================================== */
+
+function openGift() {
+
+    const gift =
+        document.getElementById(
+            "giftBox"
+        );
+
+    const result =
+        document.getElementById(
+            "giftResult"
+        );
+
+    if (gift.classList.contains("open")) {
+
+        return;
+    }
+
+    if (score < 350) {
+
+        result.innerHTML =
+            `
+            <p>
+                Oh nooo 🥲💔
+            </p>
+
+            <p class="cute-text">
+                Aapke paas ${score} points hain.
+                Gift ke liye minimum 350 points chahiye. 💗
+            </p>
+
+            <button
+                class="cute-btn"
+                onclick="restartGame()"
+            >
+                Try Again 🌸
+            </button>
+            `;
+
+        return;
+    }
+
+    gift.classList.add(
+        "open"
+    );
+
+    heartRain(
+        [
+            "🎉",
+            "💖",
+            "💝",
+            "🌸",
+            "✨",
+            "💕"
+        ],
+        80,
+        2500
+    );
+
+    setTimeout(() => {
+
+        result.innerHTML =
+            `
+            <h2>
+                Congratulations, Princess Tuba! 🎉💗
+            </h2>
+
+            <p class="cute-text">
+                Aapke paas ${score} points hain,
+                isliye aap aage badh sakti hain. 🌸
+            </p>
+
+            <button
+                class="cute-btn"
+                onclick="showProposal()"
+            >
+                Open My Heart 💗
+            </button>
+            `;
+
+    }, 900);
+}
+
+
+/* =====================================================
+   RESTART
+===================================================== */
+
+function restartGame() {
+
+    score = 0;
+
+    currentQuestion = 0;
+
+    answeredCorrectly = false;
+
+    showScreen(
+        "introScreen"
+    );
+}
+
+
+/* =====================================================
+   PROPOSAL
+===================================================== */
+
+function showProposal() {
+
+    showScreen(
+        "proposalScreen"
+    );
+
+    const text =
+        `Your smile and talking to you somehow make my day a little more special. 🥹❤️
+
+I don't know when you became more than just a crush and someone truly special to me. 🌷
+
+Whenever I talk to you, I feel a kind of happiness that's hard to explain. ✨
+
+So today, I'm finally gathering the courage to say what's in my heart… 🫶🏻
+
+Would you give me a chance to be one of the reasons behind your smile? 💗🌸
+
+Whatever your answer is, I'll respect it from my heart. ❤️`;
+
+    typeWords(
+        "proposalText",
+        text,
+        65
+    );
+}
+
+
+/* =====================================================
+   TRAIN SCREEN
+===================================================== */
+
+function showTrainScreen() {
+
+    showScreen(
+        "trainScreen"
+    );
+
+    const note =
+        `I don't know whether we will ever meet or not, but if I try, I will try until I get tired. Then in the meantime, you can talk to me as rudely as you want or do anything else.`;
+
+    typeWords(
+        "trainNote",
+        note,
+        60
+    );
+}
+
+
+/* =====================================================
+   THANK YOU
+===================================================== */
+
+function showThankYou() {
+
+    showScreen(
+        "thankYouScreen"
+    );
+
+    heartRain(
+        [
+            "💗",
+            "💞",
+            "💖",
+            "💝",
+            "🌸",
+            "✨"
+        ],
+        70,
+        3000
+    );
+}
+
+
+/* =====================================================
+   FINISH
+===================================================== */
+
+function finishGame() {
+
+    heartRain(
+        [
+            "💗",
+            "🌸",
+            "✨",
+            "❤️"
+        ],
+        50,
+        1800
+    );
+
+    setTimeout(() => {
+
+        showScreen(
+            "gameOverScreen"
+        );
+
+    }, 800);
+}
+
+
+/* =====================================================
+   TYPE WORD BY WORD
+===================================================== */
+
+function typeWords(
+    elementId,
+    text,
+    speed = 70
+) {
+
+    const element =
+        document.getElementById(
+            elementId
+        );
+
+    if (!element) return;
+
+    if (typingTimer) {
+
+        clearTimeout(
+            typingTimer
+        );
+    }
+
+    element.innerHTML = "";
+
+    const words =
+        text.split(" ");
+
+    let index = 0;
+
+    function addNextWord() {
+
+        if (index >= words.length) {
+
+            return;
+        }
+
+        const span =
+            document.createElement(
+                "span"
+            );
+
+        span.className =
+            "typing-word";
+
+        span.textContent =
+            words[index] + " ";
+
+        element.appendChild(
+            span
+        );
+
+        index++;
+
+        typingTimer =
+            setTimeout(
+                addNextWord,
+                speed
+            );
+    }
+
+    addNextWord();
+}
+
+
+/* =====================================================
+   HEART / EMOJI RAIN
+===================================================== */
+
+function heartRain(
+    emojis,
+    amount = 50,
+    duration = 2500
+) {
+
+    const container =
+        document.getElementById(
+            "rainContainer"
+        );
+
+    const interval =
+        duration / amount;
+
+    let created = 0;
+
+    const rainInterval =
+        setInterval(() => {
+
+            if (created >= amount) {
+
+                clearInterval(
+                    rainInterval
+                );
+
+                return;
+            }
+
+            createRainItem(
+                container,
+                emojis
+            );
+
+            created++;
+
+        }, interval);
+}
+
+
+/* =====================================================
+   RAIN ITEM
+===================================================== */
+
+function createRainItem(
+    container,
+    emojis
+) {
+
+    const item =
+        document.createElement(
+            "div"
+        );
+
+    item.className =
+        "rain-item";
+
+    item.textContent =
+        emojis[
+            Math.floor(
+                Math.random() *
+                emojis.length
+            )
+        ];
+
+    item.style.left =
+        `${Math.random() * 100}%`;
+
+    item.style.fontSize =
+        `${18 + Math.random() * 28}px`;
+
+    const fallDuration =
+        2.5 +
+        Math.random() * 3;
+
+    item.style.animationDuration =
+        `${fallDuration}s`;
+
+    container.appendChild(
+        item
+    );
+
+    setTimeout(() => {
+
+        item.remove();
+
+    }, fallDuration * 1000 + 500);
+}
+
+
+/* =====================================================
+   PASSWORD ENTER KEY
+===================================================== */
+
+document
+    .getElementById("passwordInput")
+    .addEventListener(
+        "keydown",
+        function(event) {
+
+            if (
+                event.key === "Enter"
+            ) {
+
+                checkPassword();
+
+            }
+
+        }
+    );
+
+
+/* =====================================================
+   PRELOAD IMAGE BEHAVIOUR
+===================================================== */
+
+window.addEventListener(
+    "load",
+    () => {
+
+        document
+            .querySelectorAll(
+                "img"
+            )
+            .forEach(
+                img => {
+
+                    img.loading =
+                        "eager";
+
+                }
+            );
+
+    }
+);
+  </script>
+</body>
+</html>
